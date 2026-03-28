@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For Charles, from Anitah 💚</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400&display=swap" rel="stylesheet"/>
+
+  <style>
+    :root {
+      --sage:     #8db5a0;
+      --sage-lt:  #c8dfd6;
+      --sage-dk:  #4a8570;
+      --mist:     #b8c9e0;
+      --mist-lt:  #dde6f0;
+      --blush:    #e8c4c4;
+      --warm:     #f5f0e8;
+      --paper:    #faf8f4;
+      --ink:      #2a2a35;
+      --ink-soft: #5a5a6e;
+      --ink-mute: #9a9aae;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Jost', sans-serif; font-weight: 300; background: var(--paper); color: var(--ink); overflow-x: hidden; cursor: none; }
+    #cur  { width:8px; height:8px; background:var(--sage-dk); border-radius:50%; position:fixed; pointer-events:none; z-index:9999; transform:translate(-50%,-50%); }
+    #ring { width:28px; height:28px; border:1px solid var(--sage-lt); border-radius:50%; position:fixed; pointer-events:none; z-index:9998; transform:translate(-50%,-50%); transition:left 0.25s ease,top 0.25s ease; }
+    .particle { position:fixed; pointer-events:none; z-index:0; opacity:0; animation:floatPart linear infinite; font-size:0.85rem; }
+    @keyframes floatPart { 0%{transform:translateY(102vh) rotate(0deg);opacity:0;} 8%{opacity:0.5;} 92%{opacity:0.3;} 100%{transform:translateY(-5vh) rotate(180deg);opacity:0;} }
+    .hero { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:5rem 1.5rem; position:relative; z-index:1; background: radial-gradient(ellipse at 15% 40%, rgba(141,181,160,0.18) 0%, transparent 55%), radial-gradient(ellipse at 85% 60%, rgba(184,201,224,0.18) 0%, transparent 55%), var(--paper); }
+    .hero-pre { font-size:0.7rem; letter-spacing:0.35em; text-transform:uppercase; color:var(--sage-dk); margin-bottom:2rem; opacity:0; animation:riseIn 1.2s 0.2s forwards; }
+    .hero-for { font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300; font-size:clamp(1rem,3vw,1.4rem); color:var(--ink-mute); margin-bottom:0.3rem; opacity:0; animation:riseIn 1.2s 0.5s forwards; }
+    .hero-name { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(5rem,20vw,13rem); line-height:0.85; color:transparent; background:linear-gradient(160deg,var(--sage-dk) 0%,#6aab90 40%,var(--mist) 80%,var(--blush) 100%); -webkit-background-clip:text; background-clip:text; letter-spacing:-0.02em; opacity:0; animation:riseIn 1.2s 0.8s forwards; }
+    .hero-rule { width:1px; height:60px; background:linear-gradient(to bottom,transparent,var(--sage-lt),transparent); margin:2.5rem auto; opacity:0; animation:riseIn 1.2s 1.1s forwards; }
+    .hero-words { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:clamp(1.1rem,3vw,1.5rem); font-weight:300; color:var(--ink-soft); max-width:500px; line-height:1.9; opacity:0; animation:riseIn 1.2s 1.4s forwards; }
+    .hero-from { margin-top:2.5rem; font-size:0.72rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--sage-dk); opacity:0; animation:riseIn 1.2s 1.7s forwards; }
+    .scroll-line { position:absolute; bottom:2.5rem; left:50%; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:6px; opacity:0; animation:riseIn 1s 2.2s forwards; }
+    .scroll-line span { font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--ink-mute); }
+    .scroll-line::after { content:''; display:block; width:1px; height:40px; background:linear-gradient(to bottom,var(--sage-lt),transparent); animation:lineGrow 2s 2.5s ease-in-out infinite; }
+    @keyframes lineGrow { 0%,100%{height:30px;opacity:0.4;} 50%{height:50px;opacity:1;} }
+    @keyframes riseIn { from{opacity:0;transform:translateY(20px);} to{opacity:1;transform:translateY(0);} }
+    section { position:relative; z-index:1; }
+    .sec-wrap { padding:7rem 1.5rem; }
+    .eyebrow { font-size:0.68rem; letter-spacing:0.28em; text-transform:uppercase; color:var(--sage-dk); margin-bottom:0.8rem; }
+    .sec-title { font-family:'Cormorant Garamond',serif; font-size:clamp(2.2rem,6vw,3.8rem); font-weight:400; line-height:1.1; color:var(--ink); margin-bottom:0.5rem; }
+    .sec-title em { font-style:italic; color:var(--sage-dk); }
+    .thin-rule { width:40px; height:1px; background:var(--sage-lt); margin:1.5rem 0; }
+    .appr-section { background:var(--warm); }
+    .appr-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.2rem; margin-top:3.5rem; }
+    .appr-card { padding:2.4rem 2rem; border-radius:2px 18px 18px 18px; background:var(--paper); border:1px solid rgba(141,181,160,0.2); position:relative; transition:transform 0.5s cubic-bezier(.2,.8,.2,1),box-shadow 0.5s; }
+    .appr-card:hover { transform:translateY(-6px); box-shadow:0 16px 50px rgba(74,133,112,0.1); }
+    .appr-card::before { content:''; position:absolute; top:0; left:0; width:3px; height:100%; border-radius:2px 0 0 2px; }
+    .appr-card:nth-child(1)::before { background:var(--sage); }
+    .appr-card:nth-child(2)::before { background:var(--mist); }
+    .appr-card:nth-child(3)::before { background:var(--blush); }
+    .appr-card:nth-child(4)::before { background:var(--sage-lt); }
+    .appr-num { font-family:'Cormorant Garamond',serif; font-size:5rem; font-weight:300; line-height:1; color:rgba(141,181,160,0.15); position:absolute; top:0.8rem; right:1.2rem; }
+    .appr-card h4 { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.35rem; color:var(--ink); margin-bottom:0.8rem; line-height:1.3; }
+    .appr-card p { font-size:0.9rem; line-height:1.9; color:var(--ink-soft); font-weight:300; }
+    .what-section { background:var(--paper); }
+    .what-inner { max-width:680px; margin:0 auto; }
+    .what-list { list-style:none; margin-top:3rem; display:flex; flex-direction:column; gap:0; }
+    .what-item { display:flex; align-items:flex-start; gap:1.5rem; padding:1.8rem 0; border-bottom:1px solid rgba(141,181,160,0.15); opacity:0; transform:translateX(-20px); transition:opacity 0.7s ease,transform 0.7s ease; }
+    .what-item.in { opacity:1; transform:translateX(0); }
+    .what-item:last-child { border-bottom:none; }
+    .what-dot { width:8px; height:8px; border-radius:50%; background:var(--sage); margin-top:0.5rem; flex-shrink:0; }
+    .what-text { font-family:'Cormorant Garamond',serif; font-size:clamp(1.15rem,3vw,1.5rem); font-style:italic; font-weight:300; line-height:1.7; color:var(--ink-soft); }
+    .what-text strong { font-weight:600; font-style:normal; color:var(--ink); }
+    .letter-section { background:var(--warm); }
+    .letter-box { max-width:640px; margin:3.5rem auto 0; background:var(--paper); border-radius:0 0 20px 20px; border-top:3px solid var(--sage); padding:clamp(2.5rem,6vw,4rem); box-shadow:0 12px 60px rgba(141,181,160,0.12); position:relative; }
+    .letter-box::before { content:'💚'; position:absolute; top:-1.6rem; left:50%; transform:translateX(-50%); font-size:2.2rem; filter:drop-shadow(0 4px 10px rgba(74,133,112,0.25)); }
+    .letter-box p { font-family:'Cormorant Garamond',serif; font-size:clamp(1.05rem,2.5vw,1.22rem); line-height:2.1; color:var(--ink-soft); margin-bottom:1.5em; }
+    .letter-box p:last-child { margin-bottom:0; }
+    .letter-open { font-weight:600; font-style:normal; color:var(--ink); font-size:1.1em; }
+    .letter-sig { text-align:right; font-style:italic; color:var(--sage-dk); margin-top:2rem !important; }
+    .quote-section { padding:7rem 1.5rem; text-align:center; background:radial-gradient(ellipse at 50% 50%,rgba(141,181,160,0.12) 0%,transparent 70%),var(--paper); }
+    .big-quote { font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300; font-size:clamp(1.6rem,5vw,3rem); line-height:1.5; color:var(--ink); max-width:700px; margin:0 auto; position:relative; padding:0 2rem; }
+    .big-quote::before { content:'"'; font-family:'Cormorant Garamond',serif; font-size:8rem; line-height:0; position:absolute; top:3rem; left:-1rem; color:rgba(141,181,160,0.25); }
+    .quote-attr { margin-top:2rem; font-size:0.72rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--sage-dk); }
+    footer { padding:3rem 1.5rem; text-align:center; background:var(--warm); border-top:1px solid rgba(141,181,160,0.2); }
+    .footer-name { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:2rem; font-weight:300; color:var(--sage-dk); margin-bottom:0.5rem; }
+    footer p { font-size:0.8rem; color:var(--ink-mute); letter-spacing:0.1em; }
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity 0.8s ease,transform 0.8s ease; }
+    .reveal.in { opacity:1; transform:translateY(0); }
+  </style>
+</head>
+<body>
+<div id="cur"></div>
+<div id="ring"></div>
+<div id="parts"></div>
+
+<section class="hero">
+  <p class="hero-pre">🌿 a page made just for you</p>
+  <p class="hero-for">this is for you,</p>
+  <h1 class="hero-name">Charles</h1>
+  <div class="hero-rule"></div>
+  <p class="hero-words">No special occasion. No birthday yet.<br/>Just me — wanting you to know<br/>how much you mean to me.</p>
+  <p class="hero-from">— from Anitah, always 💚</p>
+  <div class="scroll-line"><span>read on</span></div>
+</section>
+
+<section class="appr-section">
+  <div class="sec-wrap">
+    <div class="container">
+      <div class="reveal">
+        <p class="eyebrow">why I appreciate you</p>
+        <h2 class="sec-title">The things about you<br/><em>I hold close</em></h2>
+        <div class="thin-rule"></div>
+        <p style="color:var(--ink-soft);font-size:0.92rem;max-width:440px;line-height:1.9;">These are not big dramatic things. They are the quiet ones — the ones that made me realise I was falling.</p>
+      </div>
+      <div class="appr-grid">
+        <div class="appr-card reveal">
+          <span class="appr-num">01</span>
+          <h4>You always check on me</h4>
+          <p>The way you notice when something feels off — even through a screen, even across the distance — and you ask. Simply, gently: <em>"are you okay?"</em> That question from you carries so much weight, babe. It makes me feel less alone in this world.</p>
+        </div>
+        <div class="appr-card reveal">
+          <span class="appr-num">02</span>
+          <h4>You never stop trying</h4>
+          <p>Long distance is hard. Anyone will tell you that. But you show up — consistently, patiently, tenderly. You try to make this work even when it's not easy, and that kind of love is rare. I don't take it lightly.</p>
+        </div>
+        <div class="appr-card reveal">
+          <span class="appr-num">03</span>
+          <h4>Your hardworking spirit</h4>
+          <p>There is something quietly beautiful about watching someone put their head down and build their life with intention. You inspire me, Charles — more than you know. The way you work makes me want to be better too.</p>
+        </div>
+        <div class="appr-card reveal">
+          <span class="appr-num">04</span>
+          <h4>You make me feel safe</h4>
+          <p>Even without being physically present, you have created a space where I feel heard, cared for, and safe. That is not something everyone can do. That is not something I take for granted. Ever.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="what-section">
+  <div class="sec-wrap">
+    <div class="container">
+      <div class="what-inner">
+        <div class="reveal">
+          <p class="eyebrow">what you are to me</p>
+          <h2 class="sec-title">In my own <em>words</em></h2>
+          <div class="thin-rule"></div>
+        </div>
+        <ul class="what-list">
+          <li class="what-item"><div class="what-dot"></div><p class="what-text">You are the person I <strong>reach for</strong> when something good happens — and when something doesn't.</p></li>
+          <li class="what-item"><div class="what-dot" style="background:var(--mist);"></div><p class="what-text">You are the voice that makes <strong>late nights feel less lonely</strong> — our calls are some of my most treasured memories.</p></li>
+          <li class="what-item"><div class="what-dot" style="background:var(--blush);"></div><p class="what-text">You are proof that <strong>distance does not erase love</strong> — it just makes it more intentional.</p></li>
+          <li class="what-item"><div class="what-dot"></div><p class="what-text">You are someone I am <strong>genuinely proud</strong> to love — every single day.</p></li>
+          <li class="what-item"><div class="what-dot" style="background:var(--mist);"></div><p class="what-text">You are, simply put — <strong>one of the best things</strong> that has quietly happened to me.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="letter-section">
+  <div class="sec-wrap">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="eyebrow">from my heart</p>
+        <h2 class="sec-title" style="text-align:center;">A letter I <em>mean</em></h2>
+      </div>
+      <div class="letter-box reveal">
+        <p><span class="letter-open">Babe,</span></p>
+        <p>I made this for no reason other than I wanted you to feel loved today. Not on your birthday, not on a holiday — just on a regular day, because you deserve to feel it on those too.</p>
+        <p>Three years. We have known each other for three years, and this year something shifted — quietly, beautifully — and we became something more serious. More real. I didn't expect to feel this deeply about someone I have never stood next to. But here I am.</p>
+        <p>I think about our late night calls often. The way the world goes quiet and we just — talk. About everything and nothing. Those conversations are where I found you. The real you. And I am so glad I did.</p>
+        <p>You are hardworking, caring, patient and present in ways most people aren't even when they're standing right in front of you. You do it from miles away. That's not small, Charles. That is everything.</p>
+        <p>I love you. I appreciate you. And I just needed you to know that — today, and every day.</p>
+        <p class="letter-sig">Yours, always —<br/>Anitah 💚</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote-section">
+  <div class="big-quote reveal">"I have never held your hand, but somehow you have made me feel held — and that is the most remarkable thing."</div>
+  <p class="quote-attr reveal" style="margin-top:2rem;">— Anitah, for Charles</p>
+</section>
+
+<footer>
+  <p class="footer-name">Charles 🌿</p>
+  <p>made with love · by Anitah · just because 💚</p>
+</footer>
+
+<script>
+  const cur = document.getElementById('cur');
+  const ring = document.getElementById('ring');
+  document.addEventListener('mousemove', e => {
+    cur.style.left = e.clientX+'px'; cur.style.top = e.clientY+'px';
+    ring.style.left = e.clientX+'px'; ring.style.top = e.clientY+'px';
+  });
+  const syms = ['🌿','·','✦','◦','✿','○'];
+  const pc = document.getElementById('parts');
+  for (let i = 0; i < 20; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.textContent = syms[Math.floor(Math.random()*syms.length)];
+    p.style.cssText = `left:${Math.random()*100}vw;font-size:${Math.random()*0.6+0.5}rem;color:var(--sage-lt);animation-duration:${Math.random()*16+12}s;animation-delay:${Math.random()*14}s;`;
+    pc.appendChild(p);
+  }
+  const all = document.querySelectorAll('.reveal, .what-item');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach((e,i) => { if(e.isIntersecting){ setTimeout(()=>e.target.classList.add('in'),i*90); obs.unobserve(e.target); } });
+  }, {threshold:0.1});
+  all.forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
